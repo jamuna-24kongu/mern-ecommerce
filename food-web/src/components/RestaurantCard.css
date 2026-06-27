@@ -1,0 +1,19 @@
+.card {
+  width: 250px;
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.card img {
+  width: 250px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.card h3 {
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: 600;
+}

@@ -1,0 +1,62 @@
+.help-page {
+  min-height: 100vh;
+  background: #3d7696;
+  padding: 40px 0;
+}
+
+.help-header {
+  width: 85%;
+  margin: auto;
+  color: white;
+  margin-bottom: 40px;
+}
+
+.help-header h1 {
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.help-header p {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.faq-container {
+  width: 85%;
+  margin: auto;
+  background: white;
+  border-radius: 6px;
+  padding: 40px;
+}
+
+.faq-container h2 {
+  font-size: 42px;
+  margin-bottom: 30px;
+}
+
+.faq-item {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 0;
+  cursor: pointer;
+}
+
+.faq-question h3 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.icon {
+  font-size: 22px;
+}
+
+.faq-answer {
+  padding-bottom: 25px;
+  color: #555;
+  line-height: 1.7;
+}

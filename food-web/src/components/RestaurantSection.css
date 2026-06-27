@@ -1,0 +1,19 @@
+.section {
+  width: 85%;
+  margin: 40px auto;
+}
+
+.section h2 {
+  margin-bottom: 25px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.cards::-webkit-scrollbar {
+  display: none;
+}

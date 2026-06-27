@@ -1,0 +1,108 @@
+.cart-page {
+  background: #eef0f3;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+.cart-container {
+  max-width: 1300px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.cart-card,
+.summary-card,
+.warning-card {
+  background: white;
+  padding: 30px;
+  margin-bottom: 20px;
+}
+
+.account-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.food-img {
+  width: 150px;
+}
+
+.account-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.login-btn {
+  padding: 15px 25px;
+  border: 1px solid #4caf50;
+  background: white;
+  color: #4caf50;
+  cursor: pointer;
+}
+
+.signup-btn {
+  padding: 15px 25px;
+  border: none;
+  background: #4caf50;
+  color: white;
+  cursor: pointer;
+}
+
+.address-btn {
+  margin-top: 20px;
+  background: none;
+  border: none;
+  color: #4caf50;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.pay-btn {
+  margin-top: 20px;
+  padding: 12px 30px;
+  border: none;
+  background: #4caf50;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.item-row,
+.bill-row,
+.total-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+}
+
+.total-row {
+  font-size: 18px;
+}
+
+.warning-card {
+  border: 1px solid #ddd;
+}
+
+.note {
+  color: red;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .cart-container {
+    grid-template-columns: 1fr;
+  }
+
+  .account-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .food-img {
+    margin-top: 20px;
+  }
+}
